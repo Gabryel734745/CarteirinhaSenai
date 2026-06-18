@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tema base do app. As cores reais da UI são controladas pelo
+         Compose (core/theme/Theme.kt) — este tema XML serve principalmente
+         para a janela/status bar do sistema antes do Compose assumir. -->
+    <style name="Theme.CarteirinhaSenai" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@color/senai_black</item>
+        <item name="android:windowBackground">@color/senai_black</item>
+    </style>
+</resources>
